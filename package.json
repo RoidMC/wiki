@@ -18,7 +18,7 @@
     "astro": "^6.0.5",
     "sass": "^1.98.0",
     "sharp": "^0.34.5",
-    "starlight-image-zoom": "^0.14.1",
+    "starlight-image-zoom": "^0.14.2",
     "starlight-links-validator": "^0.20.1",
     "typescript": "^5.9.3"
   }
